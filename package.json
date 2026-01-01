@@ -1,0 +1,16 @@
+{
+  "name": "telegram-channel-monitor",
+  "version": "1.0.0",
+  "description": "Simple Telegram Bot to monitor channel posts",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["telegram", "bot", "channel", "monitor"],
+  "author": "",
+  "license": "ISC"
+}
